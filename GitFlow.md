@@ -6,8 +6,9 @@ Querida programadora, utilizaremos o seguinte GitFlow:
       * feature/nomeDev_resumoTask
       * hotfix/nomeDev_resumoBugTask
 * Após concluir o desenvolvimento da task, abrir Pull Request para mergear a sua branch com a develop;
+  * Mínimo de duas integrantes devem fazer o code review.
 * Deletar branch após o merge;
-* Mergear develop com a master conforme as features forem entregues.
+* Abrir Pull Request da develop com a Master conforme as features forem entregues.
 
 
 Exemplo gráfico de GitFlow:
