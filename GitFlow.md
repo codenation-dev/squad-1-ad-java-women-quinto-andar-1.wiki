@@ -3,8 +3,8 @@ Querida programadora, utilizaremos o seguinte GitFlow:
 * Criar branch develop a partir da Master;
 * Criar branch da tarefa a partir da develop;
   * Padrão de nomes:
-      * feature/nomeDev_resumoTask
-      * hotfix/nomeDev_resumoBugTask
+      * feature/resumoTask
+      * hotfix/resumoBugTask
 * Após concluir o desenvolvimento da task, abrir Pull Request para mergear a sua branch com a develop;
   * Mínimo de duas integrantes devem fazer o code review.
 * Deletar branch após o merge;
