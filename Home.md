@@ -31,4 +31,5 @@ Aqui abaixo, vai um belo sumário para você navegar por nossas regras e nosso p
 * [Swagger](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Swagger)
 * [FrontEnd](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/FrontEnd)
 * [Heroku](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Heroku)
+* [Banco de Dados](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Banco-de-Dados)
 
