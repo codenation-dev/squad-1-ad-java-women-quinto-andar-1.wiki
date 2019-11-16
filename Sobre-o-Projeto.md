@@ -20,5 +20,5 @@ APIs
 * Deletar log (DELETE /v1/logs/{id})
 * Autenticar sessão (POST /oauth/token)
 
-Estes endpoints foram conectados ao frontend da Aplicação e podem ser vistos/testados usando o swagger.
+Estes endpoints foram conectados ao frontend da Aplicação e podem ser vistos/testados usando o [Swagger](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Swagger).
 
