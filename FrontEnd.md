@@ -11,4 +11,4 @@ Tela de cadastro de usuário:
 Tela para recuperar senha:
 ![Recuperar senha](https://i.pinimg.com/originals/29/00/64/29006497dae17ae9305517d1f67bf371.png)
 
-O deploy foi feito no Heroku: https://quinto-log.herokuapp.com
+O deploy foi feito no [Heroku](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Heroku): https://quinto-log.herokuapp.com
