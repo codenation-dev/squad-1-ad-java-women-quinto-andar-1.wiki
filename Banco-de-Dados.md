@@ -1,0 +1,1 @@
+O banco de dados foi criado utilizando o PostgreSQL, que é um sistema gerenciador de banco de dados objeto relacional.
