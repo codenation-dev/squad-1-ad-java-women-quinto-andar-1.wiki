@@ -6,7 +6,7 @@ Também foi utilizado Maven, que é uma ferramenta de automação e gerenciament
 
 O deploy do projeto foi feito no [Heroku](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Heroku): https://quinto-log-back.herokuapp.com/swagger-ui.html.
 
-O banco utilizado é o Postgres, que é relacional.
+O [Banco de Dados](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Banco-de-Dados) utilizado é o Postgres, que é relacional.
 
 
 
