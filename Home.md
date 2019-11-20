@@ -8,19 +8,23 @@ Bem vindo ao Projeto do melhor squad desse Brasil!
 
 APIs
   Endpoints foram criados usando Java Spring para:
-* Listar usuários (GET /v1/users)
-* Salvar novo usuário (POST /v1/users), criptografando a senha
-* Listar por id (GET /v1/users/{id})
-* Atualizar usuário (PUT /v1/users/{id})
-* Deletar usuário (DELETE /v1/users/{id})
-* Alterar senha do usuário (PUT /v1/users/changePassword/{id})
-* Listar usuário por email (GET /v1/users/getData)
-* Recuperar senha (PUT /v1/users/recoverPassword)
-* Listar logs (GET /v1/logs)
-* Salvar novo log (POST /v1/logs)
-* Listar log por id (GET /v1/logs/{id})
-* Deletar log (DELETE /v1/logs/{id})
-* Autenticar sessão (POST /oauth/token)
+
+
+| URI                           | Método | Descrição                                   |
+|-------------------------------|:------:|---------------------------------------------|
+| /v1/users                     |   GET  | Listar usuários                             |
+| /v1/users                     |  POST  | Salvar novo usuário, criptografando a senha |
+| /v1/users/{id}                |   GET  | Listar usuário por id                       |
+| /v1/users/{id}                |   PUT  | Atualizar usuário                           |
+| /v1/users/{id}                | DELETE | Deletar usuário                             |
+| /v1/users/changePassword/{id} |   PUT  | Alterar senha do usuário                    |
+| /v1/users/getData             |   GET  | Listar usuário por email                    |
+| /v1/users/recoverPassword     |   PUT  | Recuperar senha                             |
+| /v1/logs                      |   GET  | Listar logs                                 |
+| /v1/logs                      |  POST  | Salvar novo log                             |
+| /v1/logs/{id}                 |   GET  | Listar log por id                           |
+| /v1/logs/{id}                 | DELETE | Deletar log                                 |
+| /oauth/token                  |  POST  | Autenticar sessão                           |
 
 Estes endpoints foram conectados ao frontend da Aplicação e podem ser vistos/testados usando o [Swagger](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Swagger).
 
