@@ -7,7 +7,7 @@ Bem vindo ao Projeto do melhor squad desse Brasil!
 ## A arquitetura do projeto é formada por:
 
 APIs
-  Endpoints foram criados usando Java Spring para:
+  Os Endpoints abaixo foram criados usando Java Spring:
 
 
 | URI                           | Método | Descrição                                   |
@@ -28,7 +28,7 @@ APIs
 
 Estes endpoints foram conectados ao frontend da Aplicação e podem ser vistos/testados usando o [Swagger](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Swagger).
 
-Aqui abaixo, vai um belo sumário para você navegar por nossas regras e nosso projeto:
+Aqui abaixo, vai um belo sumário para você navegar por nossas diretrizes e nosso projeto:
 
 * [GitFlow](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/GitFlow)
 * [BackEnd](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/BackEnd)
