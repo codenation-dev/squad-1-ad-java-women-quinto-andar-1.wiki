@@ -11,4 +11,13 @@ Tela de cadastro de usuário:
 Tela para recuperar senha:
 ![Recuperar senha](https://i.pinimg.com/originals/29/00/64/29006497dae17ae9305517d1f67bf371.png)
 
+Tela principal listando os logs:
+![Tela Principal](https://i.pinimg.com/originals/86/f4/1e/86f41e4985d124d2213276b0e99b36d2.png)
+
+Tela de edição do usuário:
+![Editar usuário](https://i.pinimg.com/originals/84/70/f6/8470f625466ebbeb9e46a1acb53035c1.png)
+
+Tela de alteração de senha:
+![Alterar senha](https://i.pinimg.com/originals/e4/aa/47/e4aa47130ad41e14d25a3c8b0f2fe8cb.png)
+
 O deploy foi feito no [Heroku](https://github.com/codenation-dev/squad-1-ad-java-women-quinto-andar-1/wiki/Heroku): https://quinto-log.herokuapp.com
