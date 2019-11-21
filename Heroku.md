@@ -24,6 +24,6 @@ Siga os seguintes passos:
 1. No terminal, utilize o comando `heroku login` para logar na sua conta do heroku;
 2. Adicione a aplicação desejada como um remote no seu projeto, usando o seguinte comando:
 `git remote add quinto-log-back https://git.heroku.com/quinto-log-back.git`
-3. Agora entre na branch desejada e faça o deploy para a sua aplicação: `git push quinto-log-back master:master`
+3. Agora entre na branch desejada e faça o deploy para a sua aplicação: `git push quinto-log-back <sua-branch>:master`
 
 Havendo qualquer alteração no projeto, basta realizar o deploy novamente utilizando o último passo.
